@@ -1,0 +1,372 @@
+/* General Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  min-height: 100vh;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h2, h3, a {
+  color: #34495e;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Header Styles */
+.logo {
+  margin: 0;
+  font-size: 1.45em;
+}
+
+.main-nav {
+  margin-top: 5px;
+}
+
+.logo a, .main-nav a {
+  padding: 10px 15px;
+  text-transform: uppercase;
+  text-align: center;
+  display: block;
+}
+
+.logo a {
+  
+  color: rgb(255, 2, 2);
+  font-weight: bolder;
+}
+
+.main-nav a {
+  color: #5e4634;
+  font-size: 0.99em;
+}
+
+.main-nav a:hover {
+  color: #718daa;
+}
+
+.header {
+  z-index: 1;
+  position: fixed;
+  width: 100%;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+  border: 1px solid #a2a2a2;
+  background-color: #f4f4f4;
+  -webkit-box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.75);
+  box-shadow: 0px 0px 14px 0px rgba(0, 0, 0, 0.75);
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  border-radius: 5px;
+}
+
+/* Media Queries */
+@media (min-width: 769px) {
+
+  .header,
+  .main-nav {
+    display: flex;
+  }
+}
+
+@media (min-width: 1025px) {
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+/* Tracking Page Styles */
+.tracking-page {
+  height: 100vh;
+  padding-top: 15%;
+  padding-left: 100px;
+  background-size: cover;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(186, 19, 183, 0.647),
+    rgba(0, 255, 140, 0.515)
+  ), url("Courier1.jpg");
+}
+
+.tracking-heading {
+  text-align: left;
+  color: rgb(41, 30, 30);
+  text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 2em;
+  margin-bottom: 0.5em;
+  max-width: 900px;
+}
+
+.tracking-subtitle {
+  color: rgb(255, 255, 255);
+  width: 900px;
+}
+
+.tracking-input {
+  padding: 1.5em 2.5em;
+  border-radius: 15px;
+  font-weight: 700;
+  margin-right: 10px;
+  width: 500px;
+}
+
+.tracking-button {
+  padding: 1.5em 2.5em;
+  border-radius: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Container Styles */
+.container {
+  position: absolute;
+  left: 40%;
+  top: 10%;
+  width: 80%;
+  width: 300px;
+  margin: 0 auto;
+  margin-top: 150px;
+}
+
+.trackingPage, .detail {
+  margin: auto;
+  text-align: center;
+  margin-top: 7.5%;
+  padding: 60px;
+  width: fit-content;
+  border-radius: 20px;
+  background-color: rgb(66, 4, 252);
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+}
+
+/* Product Detail Styles */
+.product-detail {
+  text-align: left;
+  color: rgb(163, 0, 0);
+}
+
+.product-detail h4 {
+  margin-left: 50px;
+}
+
+/* Hidden Class */
+.hidden {
+  display: none;
+}
+
+/* Tabs Styles */
+.tabs {
+  display: table-cell;
+  width: 30%;
+  background-color: rgba(130, 140, 142, 0.82);
+  padding: 10px;
+  text-align: center;
+  vertical-align: middle;
+  border: 2px solid #ffffff;
+  border-bottom: 0px;
+  position: relative;
+  font-size: 1.3em;
+  color: #ffffff;
+  border-radius: 15px;
+}
+
+.tabs:hover, p {
+  cursor: auto;
+}
+
+#lt {
+  background-color: rgb(12, 132, 189);
+}
+
+/* Input Styles */
+input {
+  display: block;
+  margin: 20px 13px;
+  padding: 10px;
+  font-size: 1.3em;
+  outline: 2px solid #dfdfdf;
+  border-radius: 15px;
+}
+
+
+h3 {
+  display: table-cell;
+  vertical-align: middle;
+  padding: 10px 15px;
+  font-size: 1.5em;
+  color: #ffffff;
+}
+
+p {
+  padding: 10px 15px;
+  font-size: 1.3em;
+  color: #ffffff;
+}
+
+.tracking-input {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Services Styles */
+.services {
+  padding: 80px 0;
+  background-image:linear-gradient(to right,
+  rgba(16, 224, 61, 0.647),
+  rgba(98, 36, 164, 0.688)), url("cargo.jpeg");
+}
+
+.service {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.service-content {
+  margin-top: 40px;
+}
+
+.service-heading {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.service-description {
+  font-size: 1.1em;
+  margin-bottom: 40px;
+  color: #fbf9f9;
+}
+
+.service-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.service-option {
+  flex: 1;
+  margin: 20px;
+  padding: 30px;
+  border-radius: 8px;
+  background-image: radial-gradient(rgb(59, 59, 223), rgba(189, 11, 243, 0.571));
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.service-option:hover {
+  transform: translateY(-20px);
+}
+
+.service-icon {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+.service-title {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.service-text {
+  font-size: 1em;
+  color: #edeaead8;
+}
+
+/* About Us Styles */
+.about-heading {
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 3em;
+}
+
+.about-subheading {
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 2em;
+  margin-bottom: 0.5em;
+  max-width: 600px;
+}
+
+.about-us {
+  padding: 150px 0 100px 100px;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(78, 61, 190, 0.647),
+    rgba(0, 0, 255, 0.515)
+  ), url("about_us.jpeg");
+}
+
+.skills {
+  color: rgb(3, 245, 128);
+  text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: x-large;
+}
+
+/* Contact Us Styles */
+.contact-us {
+  color: white;
+  padding: 150px 0 100px 100px;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(74, 33, 219, 0.516),
+    rgba(190, 25, 30, 0.564)
+  ), url("plane.jpg");
+}
+
+.contact {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+.office-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.office {
+  flex: 1;
+  padding: 20px;
+  border: 1px solid #ccc;
+  margin: 10px;
+  text-align: center;
+}
+
+.office h3 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.office p {
+  margin: 0;
+}
+
+.office:hover {
+  transform: translateY(20px);
+}

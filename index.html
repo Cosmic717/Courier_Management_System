@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <title>Courier Management System</title>
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="logo"><a href="#">Courier Management System</a></h1>
+        <ul class="main-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about_us">About Us</a></li>
+            <li><a href="#contact_us">Contact</a></li>
+        </ul>
+    </header>
+    <div class="tracking-page">
+        <c>
+            <h1 class="tracking-heading">Track the status of your Parcel</h1>
+        </c>
+
+        <p class="tracking-subtitle">
+            Enter the tracking number of your parcel to track the status of your
+            parcel.
+        </p>
+        <form action="/" method="POST" onsubmit="event.preventDefault(); track(event);">
+            <input type="text" name="tracking" id="trackingId" class="tracking-input"
+                placeholder="Enter Your tracking number" />
+            <input type="submit" value="Track" class="tracking-button" />
+        </form>
+    </div>
+    <div class="container detail hidden">
+        <h3>Your Product Details</h3>
+        <hr />
+        <div class="product-detail">
+            <p>Product ID: <span id="productId"></span></p>
+            <p>Product is: <span id="productName"></span></p>
+            <p>Status: <span id="productStatus"></span></p>
+        </div>
+    </div>
+
+    <div id="services" class="services">
+        <div class="service">
+            <div class="service-content">
+                <h1 class="service-heading">CARGO SHIPPING SERVICES</h1>
+                <p class="service-description">We offer a variety of shipping solutions to meet your needs.</p>
+
+                <div class="service-options">
+                    <div class="service-option">
+                        <h3 class="service-title">AIR FREIGHT</h3>
+                        <p class="service-text">Fast and reliable air cargo services to deliver your goods globally.</p>
+                    </div>
+
+                    <div class="service-option">
+                        <h3 class="service-title">ROAD FREIGHT</h3>
+                        <p class="service-text">Efficient road freight solutions for domestic and cross-border
+                            shipments.</p>
+                    </div>
+
+                    <div class="service-option">
+                        <h3 class="service-title">OCEAN FREIGHT</h3>
+                        <p class="service-text">Cost-effective ocean freight services for large and heavy shipments.</p>
+                    </div>
+
+                    <div class="service-option">
+                        <h3 class="service-title">RAIL FREIGHT</h3>
+                        <p class="service-text">Sustainable rail freight options for eco-friendly transportation
+                            solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="about_us" class="about-us">
+        <div class="about-section">
+            <div class="inner-container">
+                <h1 class="about-heading">About Us</h1>
+                <h3 class="about-subheading">Who we are</h3>
+                <p class="about-us-text" style="text-align: justify;">
+                    We are a seasoned Courier Management System with over a decade of dedicated service in the logistics
+                    industry. Our platform caters to both customers and employees, offering a seamless experience for
+                    parcel tracking and management. For our valued customers, we ensure real-time tracking capabilities,
+                    allowing them to monitor their parcels every step of the way. Meanwhile, our employee-focused
+                    features streamline parcel handling, ensuring efficient and timely deliveries. Committed to
+                    excellence, we prioritize customer satisfaction, reliability, and transparency in all our
+                    operations. Over the years, we have earned a solid reputation in the market for our trustworthy
+                    services, innovative solutions, and unwavering dedication to meeting the diverse needs of our
+                    clientele. At the heart of our success lies a deep-rooted commitment to delivering quality service
+                    and fostering lasting relationships with our customers and partners.
+                </p>
+                <div class="skills">
+                    <span>Keep Shipping !!</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="contact_us" class="contact-us">
+        <div class="contact">
+            <div class="form-txt">
+                <h1 class="contact-heading">CONTACT US</h1>
+                <span>Originating as a high-end interiors contractor, our attention to detail remains unparalleled. We
+                    prioritize precision and excellence in every facet of our operations.</span>
+
+                <div class="office-container">
+                    <div class="office">
+                        <h3>USA</h3>
+                        <p>195 E Parker Square Dr,<br>Parker, CO 801<br>Phone: +43 982-314-0958</p>
+                    </div>
+
+                    <div class="office">
+                        <h3>INDIA</h3>
+                        <p>HW95+C9C, Mhada Colony, Maharashtra 411014<br>Phone: +91 20 1234 5678</p>
+
+                    </div>
+
+                    <div class="office">
+                        <h3>UK</h3>
+                        <p>10 Upper Thames St,<br>London EC4R 3TA<br>Phone: +44 20 7123 4567</p>
+                    </div>
+
+                    <div class="office">
+                        <h3>AUSTRALIA</h3>
+                        <p>Level 5, 66 Clarence St,<br>Sydney NSW 2000<br>Phone: +61 2 9876 5432</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
